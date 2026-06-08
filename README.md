@@ -253,7 +253,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 For questions, suggestions, or collaborations:
 
 - **GitHub**: [@Samarth-Sanjay-Jadhav](https://github.com/Samarth-Sanjay-Jadhav)
-- **Repository**: [agrivit-sentinel](https://github.com/Samarth-Sanjay-Jadhav/AgriVIT-AI-Decision-Support-System)
+- **Repository**: [AgriVIT-AI-Decision-Support-System](https://github.com/Samarth-Sanjay-Jadhav/AgriVIT-AI-Decision-Support-System)
 
 ---
 
