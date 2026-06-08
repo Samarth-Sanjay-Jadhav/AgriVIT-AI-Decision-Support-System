@@ -1,4 +1,4 @@
-# 🌾 AgriVit-Sentinel
+# 🌾 AgriVIT-AI-Decision-Support-System
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 
 ## 📋 Overview
 
-**AgriVit-Sentinel** is a comprehensive agricultural intelligence system that leverages deep learning and machine learning to provide farmers with actionable insights for crop management, pest detection, and fertilizer optimization. Built with Flask and TensorFlow, this platform integrates multiple AI models to deliver real-time recommendations.
+**AgriVIT-AI-Decision-Support-System** is a comprehensive agricultural intelligence system that leverages deep learning and machine learning to provide farmers with actionable insights for crop management, pest detection, and fertilizer optimization. Built with Flask and TensorFlow, this platform integrates multiple AI models to deliver real-time recommendations.
 
 ### 🎯 Key Capabilities
 
@@ -69,8 +69,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/vivekrajsingh04/agrivit-sentinel.git
-   cd agrivit-sentinel
+   git clone https://github.com/Samarth-Sanjay-Jadhav/AgriVIT-AI-Decision-Support-System.git
+   cd agrivit
    ```
 
 2. **Create virtual environment**
@@ -132,7 +132,7 @@
 ### Project Structure
 
 ```
-agrivit-sentinel/
+agrivit/
 ├── app.py                      # Flask application entry point
 ├── cnn_model.py               # Pest detection CNN architecture
 ├── crop_model.py              # Crop recommendation ML pipeline
@@ -232,15 +232,9 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ---
 
-## 📝 License
+## 👥 Author
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👥 Authors
-
-**Vivek Raj Singh** - [@vivekrajsingh04](https://github.com/vivekrajsingh04)
+**Samarth Sanjay Jadhav** - [@Samarth-Sanjay-Jadhav](https://github.com/Samarth-Sanjay-Jadhav)
 
 
 ---
@@ -258,9 +252,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions, suggestions, or collaborations:
 
-- **GitHub**: [@vivekrajsingh04](https://github.com/vivekrajsingh04)
-- **Repository**: [agrivit-sentinel](https://github.com/vivekrajsingh04/agrivit-sentinel)
-- **Issues**: [Report a bug](https://github.com/vivekrajsingh04/agrivit-sentinel/issues)
+- **GitHub**: [@Samarth-Sanjay-Jadhav](https://github.com/Samarth-Sanjay-Jadhav)
+- **Repository**: [agrivit-sentinel](https://github.com/Samarth-Sanjay-Jadhav/AgriVIT-AI-Decision-Support-System)
 
 ---
 
